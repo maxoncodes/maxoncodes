@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.maxoncodes.com/" target="_blank">
+  <a href="https://maxon.maxoncodes.com/" target="_blank">
     🌐 Portfolio
   </a>
   &nbsp;•&nbsp;
@@ -26,7 +26,7 @@
     📚 Blog
   </a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/maxonofficial" target="_blank">
+  <a href="https://github.com/maxoncodes" target="_blank">
     💻 GitHub
   </a>
 </p>
