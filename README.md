@@ -78,27 +78,10 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=maxoncodes&show_icons=true&theme=transparent&title_color=2D858F&icon_color=2D858F&text_color=555&border_color=2D858F&hide_rank=true&include_all_commits=true&count_private=true" alt="GitHub Stats">
-  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=maxoncodes&layout=compact&theme=transparent&title_color=2D858F&border_color=2D858F&langs_count=10&hide=html,css" alt="Top Languages">
-</p>
-
----
-
 ## 🔥 GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=maxoncodes&theme=transparent&ring=2D858F&fire=2D858F&currStreakLabel=2D858F&border=2D858F&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak">
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=maxoncodes&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies">
 </p>
 
 ---
