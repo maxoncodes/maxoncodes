@@ -69,7 +69,7 @@
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,bootstrap,javascript,typescript,react,nextjs,redux,vite,nodejs,express,nestjs,mongodb,mysql,postgres,redis,php,python,firebase,supabase,graphql,git,github,vscode,figma,postman,vercel,netlify,docker,nginx,aws&theme=light" alt="Tech Stack">
+  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,bootstrap,javascript,typescript,react,nextjs,redux,vite,nodejs,express,nestjs,mongodb,mysql,postgres,redis,php,python,firebase,supabase,git,github,vscode,figma,vercel,netlify,docker,aws&theme=light" alt="Tech Stack">
 </p>
 
 <p align="center">
