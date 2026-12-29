@@ -7,7 +7,7 @@
 <h1 align="center">Hi 👋 I'm Maxon</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=2D858F&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer;UI%2FUX+Designer;Technical+Blogger;Node.js+%7C+React+%7C+TypeScript;Building+Modern+Web+Applications" alt="Typing Animation">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&color=2D858F&center=true&vCenter=true&width=750&lines=Full+Stack+Web+Developer;UI%2FUX+Designer;Technical+Blogger;Node.js+%7C+React+%7C+TypeScript;Building+Modern+Web+Applications;Open+Source+Enthusiast" alt="Typing Animation">
 </p>
 
 <p align="center">
@@ -16,39 +16,64 @@
 
 <p align="center">
   <a href="https://maxon.maxoncodes.com/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐 Portfolio-2D858F?style=for-the-badge&logo=googlechrome&logoColor=white">
+    <img src="https://img.shields.io/badge/🌐%20Portfolio-2D858F?style=for-the-badge&logo=googlechrome&logoColor=white">
   </a>
   <a href="https://www.maxoncodes.com/" target="_blank">
-    <img src="https://img.shields.io/badge/📚 Blog-2D858F?style=for-the-badge&logo=hashnode&logoColor=white">
+    <img src="https://img.shields.io/badge/📚%20Blog-2D858F?style=for-the-badge&logo=hashnode&logoColor=white">
   </a>
   <a href="https://github.com/maxoncodes" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://razorpay.me/@maxoncodes" target="_blank">
+    <img src="https://img.shields.io/badge/☕%20Support-FF6B35?style=for-the-badge&logo=razorpay&logoColor=white">
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=maxoncodes&label=Profile%20Views&color=2D858F&style=for-the-badge">
-  <img src="https://img.shields.io/github/followers/maxoncodes?style=for-the-badge&color=2D858F&label=Followers">
-  <img src="https://img.shields.io/github/stars/maxoncodes?style=for-the-badge&color=2D858F&label=Stars">
+  <img src="https://img.shields.io/github/followers/maxoncodes?style=for-the-badge&color=2D858F&label=Followers&logo=github">
+  <img src="https://img.shields.io/github/stars/maxoncodes?style=for-the-badge&color=2D858F&label=Stars&logo=github">
 </p>
 
 ---
 
 ## 💫 About Me
 
-- 💻 **Full Stack Web Developer** — building production-ready applications end to end
-- 🎨 **UI/UX Designer** — crafting clean, accessible, and responsive interfaces
-- 🚀 **Modern Web Applications** — performance-first, SEO-friendly, and scalable
-- 📝 **Technical Blogger** at **MaxonCodes** — tutorials, guides, and developer insights
-- 🤖 **AI, Automation & Developer Tools** — exploring practical AI integrations
-- ⚡ **Passionate** about performance, SEO, and clean code
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**👨‍💻 Who I Am**
+- 💻 **Full Stack Web Developer** — production-ready apps end to end
+- 🎨 **UI/UX Designer** — clean, accessible, responsive interfaces
+- 🚀 **Modern Web Apps** — performance-first, SEO-friendly, scalable
+- 📝 **Technical Blogger** at **MaxonCodes**
+- 🤖 **AI & Automation** — practical AI integrations
+
+</td>
+<td width="50%" valign="top">
+
+**⚡ What Drives Me**
+- ⚡ Performance, SEO, and clean code
+- 🧩 Clean architecture and reusable components
+- 📚 Teaching through tutorials and code walkthroughs
+- 🌱 Always learning new tools and patterns
+- 🤝 Open to collaboration and open source
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,nodejs,express,mongodb,mysql,php,python,firebase,git,github,vscode,figma,postman,vercel,netlify&theme=light" alt="Tech Stack">
+  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,bootstrap,javascript,typescript,react,nextjs,redux,vite,nodejs,express,nestjs,mongodb,mysql,postgres,redis,php,python,firebase,supabase,graphql,git,github,vscode,figma,postman,vercel,netlify,docker,nginx,aws&theme=light" alt="Tech Stack">
+</p>
+
+<p align="center">
+  <em>Frontend · Backend · Databases · DevOps · Design · Cloud</em>
 </p>
 
 ---
@@ -56,8 +81,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=maxoncodes&show_icons=true&theme=transparent&title_color=2D858F&icon_color=2D858F&text_color=555&border_color=2D858F&hide_rank=true" alt="GitHub Stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maxoncodes&layout=compact&theme=transparent&title_color=2D858F&border_color=2D858F&langs_count=8" alt="Top Languages">
+  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=maxoncodes&show_icons=true&theme=transparent&title_color=2D858F&icon_color=2D858F&text_color=555&border_color=2D858F&hide_rank=true&include_all_commits=true&count_private=true" alt="GitHub Stats">
+  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=maxoncodes&layout=compact&theme=transparent&title_color=2D858F&border_color=2D858F&langs_count=10&hide=html,css" alt="Top Languages">
 </p>
 
 ---
@@ -65,21 +90,81 @@
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=maxoncodes&theme=transparent&ring=2D858F&fire=2D858F&currStreakLabel=2D858F&border=2D858F" alt="GitHub Streak">
+  <img src="https://streak-stats.demolab.com?user=maxoncodes&theme=transparent&ring=2D858F&fire=2D858F&currStreakLabel=2D858F&border=2D858F&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak">
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=maxoncodes&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies">
 </p>
 
 ---
 
 ## 🚀 What I Build
 
-| Area | Focus |
-|------|-------|
-| **Full Stack Apps** | End-to-end web applications with modern frameworks |
-| **Backend & APIs** | REST APIs, authentication, and scalable server systems |
-| **AI Applications** | Practical AI-powered tools and automations |
-| **Developer Tools** | Utilities that improve developer workflows |
-| **Technical Content** | Blogs, tutorials, and code walkthroughs |
-| **UI/UX** | Responsive, accessible, and performance-focused interfaces |
+<table align="center">
+<tr>
+<td align="center" width="33%">
+
+### 🌐 Full Stack Apps
+End-to-end web applications with modern frameworks
+
+</td>
+<td align="center" width="33%">
+
+### ⚡ Backend & APIs
+REST APIs, auth, and scalable server systems
+
+</td>
+<td align="center" width="33%">
+
+### 🤖 AI Applications
+Practical AI-powered tools and automations
+
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+
+### 🎯 Developer Tools
+Utilities that improve developer workflows
+
+</td>
+<td align="center" width="33%">
+
+### 📚 Technical Content
+Blogs, tutorials, and code walkthroughs
+
+</td>
+<td align="center" width="33%">
+
+### 🎨 UI/UX
+Responsive, accessible, performance-focused interfaces
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💖 Support My Work
+
+<p align="center">
+  <em>If my projects, blogs, or tutorials have helped you, consider supporting my work.</em>
+</p>
+
+<p align="center">
+  <a href="https://razorpay.me/@maxoncodes" target="_blank">
+    <img src="https://img.shields.io/badge/☕%20Support%20on%20Razorpay-FF6B35?style=for-the-badge&logo=razorpay&logoColor=white" alt="Support on Razorpay">
+  </a>
+</p>
+
+<p align="center">
+  <em>Every contribution helps me keep building free tools and content for the developer community.</em>
+</p>
 
 ---
 
@@ -95,6 +180,9 @@
   <a href="https://github.com/maxoncodes" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
+  <a href="https://razorpay.me/@maxoncodes" target="_blank">
+    <img src="https://img.shields.io/badge/Support-FF6B35?style=for-the-badge&logo=razorpay&logoColor=white">
+  </a>
 </p>
 
 ---
@@ -107,5 +195,8 @@
 <p align="center">
   <a href="https://www.maxoncodes.com/" target="_blank">
     <img src="https://img.shields.io/badge/Visit%20MaxonCodes-2D858F?style=for-the-badge&logo=google-chrome&logoColor=white">
+  </a>
+  <a href="https://razorpay.me/@maxoncodes" target="_blank">
+    <img src="https://img.shields.io/badge/☕%20Buy%20Me%20a%20Coffee-FF6B35?style=for-the-badge&logo=buymeacoffee&logoColor=white">
   </a>
 </p>
